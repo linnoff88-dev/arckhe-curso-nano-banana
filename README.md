@@ -32,9 +32,9 @@ O formato educacional Ã© v6.2; a versÃ£o do conteÃºdo Ã© 1.1.0.
 
 ## Mais no ARCKHÉ
 
-- [Ficha do curso](https://www.inema.club/cursos/284-nano-banana-pro-v6-2-campanha-de-marca-completa/)
-- [Guia para aprender IA](https://www.inema.club/aprender-inteligencia-artificial/)
-- [CatÃ¡logo](https://www.inema.club/cursos/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
+- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
+- [CatÃ¡logo](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
 
 ## English / EspaÃ±ol
 
@@ -57,9 +57,9 @@ EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o sim
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/284-nano-banana-pro-v6-2-campanha-de-marca-completa/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-nano-banana/)
 <!-- /arckhe-backlink:v1 -->
 
 ---
